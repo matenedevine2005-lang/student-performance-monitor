@@ -13,7 +13,7 @@ This is a advanced web-based application using in Python (Django), Javascript, C
 ## How to Run
 You need to have python installed in your system. Then you can do "python manage.py runserver" to run the application.
 
-## Login Credentials
+## Demo Login Credentials
 
 | Faculty       | Student          | Higher Authorities  |
 | ------------- |:-------------:| -----|
